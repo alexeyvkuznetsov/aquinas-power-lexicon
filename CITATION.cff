@@ -5,6 +5,8 @@ message: >-
 type: software
 title: "Господство, полномочия, правление: лексика власти у Фомы Аквинского. Код, результаты и интерактивное приложение"
 version: "1.0.0"
+date-released: 2026-12-20
+doi: "10.5281/zenodo.25461995"
 authors:
   - family-names: Kuznetsov
     given-names: Alexey V.
