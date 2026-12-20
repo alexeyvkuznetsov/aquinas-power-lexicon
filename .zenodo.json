@@ -1,30 +1,40 @@
 {
-  "title": "Господство, полномочия, правление: лексика власти у Фомы Аквинского. Код, таблицы и дополнительные материалы",
-  "description": "Код, таблицы результатов, рисунки, приложение и подборка латинских контекстов (К1–К54) к статье «Господство, полномочия, правление: лексика власти у Фомы Аквинского»: дистрибутивно-семантический и сетевой анализ одиннадцати латинских обозначений власти на модели LiLa Opera Maiora (fastText skip-gram, 100 измерений). Файл модели в архив не входит.",
+  "title": "Господство, полномочия, правление: лексика власти у Фомы Аквинского. Код, результаты и интерактивное приложение",
+  "description": "<p>Материалы к статье А. В. Кузнецова «Господство, полномочия, правление: лексика власти у Фомы Аквинского». Статья прошла рецензирование. Публикация планируется в журнале «Историческая информатика», № 4 за 2026 год.</p><p>Исследование сопоставляет контекстное окружение одиннадцати латинских обозначений власти в сочинениях Фомы Аквинского. Основная сеть объединяет 125 лемм и 724 связи. В архив входят ноутбук Jupyter с расчётами и его HTML-версия, 18 таблиц CSV, 27 рисунков, сводное приложение в PDF, 54 латинских фрагмента с рабочими переводами и интерактивное приложение. Для просмотра откройте html/aquinas_power.html в браузере после распаковки архива.</p><p>Код автора распространяется по лицензии MIT. Авторские таблицы, рисунки и текст — по лицензии CC BY 4.0. Условия исходных изданий и сторонних материалов сохраняются. Модель LiLa и рукопись статьи в архив не входят.</p><p>Research software and supporting materials for a study of eleven Latin terms of power in Thomas Aquinas. The analysis uses the LiLa Opera Maiora fastText model. The offline dashboard includes five network variants, eleven local networks, pairwise similarities, community stability across repeated Leiden runs and Latin passages with Russian translations. Original code is licensed under MIT. The author's original tables, figures and text are licensed under CC BY 4.0. Third-party materials retain their own terms.</p>",
   "upload_type": "software",
   "creators": [
-    { "name": "Kuznetsov, Alexey V." }
+    {
+      "name": "Kuznetsov, Alexey V.",
+      "orcid": "0000-0003-4755-250X",
+      "affiliation": "Institute of World History of the Russian Academy of Sciences"
+    }
   ],
   "language": "rus",
-  "license": "MIT",
+  "license": "mit",
   "keywords": [
     "Thomas Aquinas",
+    "Opera Maiora",
+    "Index Thomisticus",
     "Latin",
-    "word embeddings",
+    "historical semantics",
     "distributional semantics",
+    "word embeddings",
+    "fastText",
     "network analysis",
-    "digital humanities"
+    "digital humanities",
+    "Фома Аквинский",
+    "лексика власти"
   ],
   "related_identifiers": [
     {
-      "identifier": "http://hdl.handle.net/20.500.11752/OPEN-996",
-      "relation": "references",
-      "scheme": "handle"
+      "identifier": "https://hdl.handle.net/20.500.11752/OPEN-996",
+      "relation": "references"
     },
     {
-      "identifier": "10.4000/ijcol.624",
-      "relation": "references",
-      "scheme": "doi"
+      "identifier": "https://doi.org/10.4000/ijcol.624",
+      "relation": "references"
     }
-  ]
+  ],
+  "version": "1.0.0",
+  "access_right": "open"
 }

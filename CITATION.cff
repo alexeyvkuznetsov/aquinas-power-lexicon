@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: >-
+  Cite the archived version of this software that you used. Cite the
+  accompanying journal article separately once it is published.
+type: software
+title: "Господство, полномочия, правление: лексика власти у Фомы Аквинского. Код, результаты и интерактивное приложение"
+version: "1.0.0"
+authors:
+  - family-names: Kuznetsov
+    given-names: Alexey V.
+    affiliation: Institute of World History of the Russian Academy of Sciences
+    orcid: "https://orcid.org/0000-0003-4755-250X"
+repository-code: "https://github.com/alexeyvkuznetsov/aquinas-power-lexicon"
+abstract: >-
+  Distributional and network analysis of eleven Latin terms of power in the
+  works of Thomas Aquinas using the LiLa Opera Maiora embeddings. Includes
+  a notebook, tables, figures, a PDF appendix, Latin passages with Russian
+  translations and an offline interactive application. MIT covers original
+  code. CC BY 4.0 covers the author's original tables, figures and text.
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Thomas Aquinas
+  - Opera Maiora
+  - Index Thomisticus
+  - Latin
+  - historical semantics
+  - distributional semantics
+  - word embeddings
+  - fastText
+  - network analysis
+  - digital humanities
+  - Фома Аквинский
+  - лексика власти
